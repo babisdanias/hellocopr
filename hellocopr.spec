@@ -1,5 +1,5 @@
 Name:           hellocopr
-Version:        1.0.0
+Version:        1.0.1
 Release:        1%{?dist}
 Summary:        A trivial program to show packaging with tito and Copr
 
@@ -35,6 +35,10 @@ It shows how to package software with tito and build it in Copr.
 %{_bindir}/hellocopr
 
 %changelog
+* Sun Dec 06 2026 Babis 1.0.1-1
+- Single-source the program version
+  (289634866+babisdanias@users.noreply.github.com)
+
 * Sun Dec 06 2026 Babis 1.0.0-1
 - new package built with tito
 
