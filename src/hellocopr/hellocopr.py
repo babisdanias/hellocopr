@@ -1,4 +1,4 @@
-__version__ = "1.0.0"
+from hellocopr import __version__
 
 
 def main():

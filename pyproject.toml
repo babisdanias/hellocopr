@@ -4,8 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hellocopr"
-version = "1.0.0"
+dynamic = ["version"]
 description = "A trivial program to show packaging with tito and Copr"
 
 [project.scripts]
 hellocopr = "hellocopr.hellocopr:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "hellocopr.__version__"}
